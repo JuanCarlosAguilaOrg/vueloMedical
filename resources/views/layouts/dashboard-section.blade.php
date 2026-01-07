@@ -48,7 +48,7 @@
                 <div class="card-dashboard bg-white text-center">
                     <div class="icon mb-2"><i class="bi bi-person-badge"></i></div>
                     <h6>Medicos</h6>
-                    <h4>{{ $psicologos ?? 0 }}</h4>
+                    <h4>{{ $medicos ?? 0 }}</h4>
                     <span class="text-success"><i class="bi bi-arrow-up"></i> +5%</span>
                 </div>
             </div>

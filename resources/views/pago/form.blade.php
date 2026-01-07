@@ -9,7 +9,7 @@
                     <option value="{{ $cita->id }}" {{ old('cita_id', $pago?->cita_id) == $cita->id ? 'selected' : '' }}>
                         {{ $cita->fecha }} - {{ $cita->paciente?->nombre ?? 'Sin paciente' }} - {{ $cita->medico?->nombre ?? 'Sin medico' }}
                     </option>
-                @endforeach
+                @endforeach 
             </select>
             {!! $errors->first('cita_id', '<div class="invalid-feedback" role="alert"><strong>:message</strong></div>') !!}
         </div>
